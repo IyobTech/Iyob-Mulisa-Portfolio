@@ -38,8 +38,9 @@ A workflow is included in `.github/workflows/pages.yml` to publish the static si
 
 ## Personalization and assets
 
-- Replace the clearly marked gallery placeholders with real photographs and certificate scans.
-- Add images to `assets/images/` and update the relevant gallery markup in `index.html`.
+- The gallery markup now references the ten real image assets listed below. Extract the supplied `iyob-portfolio-images.zip` into the repository root so the images are placed in `assets/images/`.
+- Image files: `ai-teaching-classroom.jpg`, `ai-startup-center.jpg`, `science-lab.jpg`, `electronics-presentation.jpg`, `ai-installation.jpg`, `stem-fullstack-certificate.jpg`, `udacity-data-analysis.jpg`, `udacity-programming-fundamentals.jpg`, `udacity-ai-fundamentals.jpg`, and `udacity-android-developer.jpg`.
+- The zip contains optimized web copies; keep your originals separately for archival use.
 - The music corner accepts a local audio file selected by the visitor. It does not autoplay or embed unlicensed music.
 - Update the language dictionary in `script.js` when editing copy. The current interface includes English, Amharic, and Afaan Oromo.
 - Add verified contact details only when they are ready to be public.
