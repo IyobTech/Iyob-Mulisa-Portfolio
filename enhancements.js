@@ -53,7 +53,7 @@
     figure.setAttribute("role","button");
     figure.setAttribute("aria-label","Open photograph: " + (img.alt || "portfolio image"));
     const open = () => {
-      if (!img.getAttribute("src") || img.classList.contains("image-missing")) return;
+      if (!img.isConnected || !img.getAttribute("src") || figure.classList.contains("image-missing")) return;
       lastTrigger = figure;
       preview.src = img.currentSrc || img.src;
       preview.alt = img.alt || "";
