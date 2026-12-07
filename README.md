@@ -1,62 +1,59 @@
-# Iyob Mulisa — Personal Portfolio
+# Iyob Mulisa — From Curiosity to Creation
 
-A responsive, dark-first personal portfolio for **Iyob Mulisa**, designed around the idea **“From Curiosity to Creation.”** The visual direction blends Ethiopian-inspired geometry, deep forest tones, warm gold, and a calm editorial layout.
+An Ethiopian Futurism-inspired personal portfolio for Iyob Mulisa, a Grade 12 student at Ambo Ifa Boru Special Boarding Secondary School, technology explorer, student researcher, developer, AI learner, and AI educator.
 
-## Live site
+## Live website
+https://iyobtech.github.io/Iyob-Mulisa-Portfolio/
 
-After enabling GitHub Pages, the site will be available at:
+## Creative direction
+A cinematic, dark-first visual identity combining Ethiopian-inspired geometry, emerald and antique-gold lighting, editorial typography, abstract motion, and multilingual storytelling.
 
-`https://iyobtech.github.io/Iyob-Mulisa-Portfolio/`
+## Website sections
+- Hero and personal introduction
+- About and educational background
+- Learning journey and milestones
+- Traditional technology research
+- Ambo Health Hub and AI scam-detection project showcases
+- AI teaching and knowledge sharing for Grade 9–12 students
+- Canva for visual learning materials and GitHub for digital project workflows
+- Photo and certificate gallery
+- English, Amharic, and Afaan Oromo interface
+- Upper-right music player panel
+- Contact and social links
 
-## Built with
+## Photo upload guide
+Photo areas are prepared with designed placeholders. Upload original photographs to the assets/images/ directory using these exact filenames:
 
-- Semantic HTML5
-- CSS (responsive layout, motion, reduced-motion support)
-- Vanilla JavaScript
+| Filename | Used for |
+|---|---|
+| iyob-portrait.jpg | Main hero portrait |
+| ai-teaching-classroom.jpg | Teaching AI to Grade 9–12 students |
+| ai-startup-center.jpg | AI Startup Center experience |
+| technology-presentation.jpg | Technology presentation |
+| stem-center-certificate.jpg | STEM Center Full-Stack Development certificate |
+
+Preserve original files exactly. Do not crop, resize, compress, rotate, filter, or convert their formats. The layout handles display positioning without editing the source images.
+
+Until photographs are uploaded, designed placeholders are shown instead of broken-image icons.
+
+## Music
+The music panel does not autoplay. Visitors can select an audio file they own or have permission to use. External listening links can be added without redistributing copyrighted recordings.
+
+## Technology
+- HTML5, CSS3, Vanilla JavaScript
 - Google Fonts: Manrope, DM Mono, Noto Sans Ethiopic
-
-No build step, package manager, API key, or backend is required.
+- GitHub Pages static hosting
+- No build step, backend, package manager, or API key required
 
 ## Run locally
+Open index.html, or run: python -m http.server 8000
+Then visit http://localhost:8000.
 
-Open `index.html` in a browser, or use a simple local server:
+## GitHub Pages deployment
+Open repository Settings → Pages and select GitHub Actions as the deployment source. The included .github/workflows/pages.yml workflow deploys the static website when changes are pushed to main.
 
-```bash
-python -m http.server 8000
-```
+## Accuracy and integrity
+Ambo Health Hub is described as a developed project whose possible hospital implementation remains under review and discussion. The AI scam-detection model has no unsupported accuracy claims. The research is described as a student research project without invented findings. The AI teaching section reflects knowledge sharing with Grade 9–12 students, using Canva and GitHub as learning tools.
 
-Then visit `http://localhost:8000`.
-
-## Deploy with GitHub Pages
-
-1. Open this repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**.
-4. Save and wait for GitHub Pages to publish.
-
-A workflow is included in `.github/workflows/pages.yml` to publish the static site using GitHub Actions. If you prefer the workflow, configure Pages to use **GitHub Actions** in Settings → Pages.
-
-## Personalization and assets
-
-- The gallery markup now references the ten real image assets listed below. Extract the supplied `iyob-portfolio-images.zip` into the repository root so the images are placed in `assets/images/`.
-- Image files: `ai-teaching-classroom.jpg`, `ai-startup-center.jpg`, `science-lab.jpg`, `electronics-presentation.jpg`, `ai-installation.jpg`, `stem-fullstack-certificate.jpg`, `udacity-data-analysis.jpg`, `udacity-programming-fundamentals.jpg`, `udacity-ai-fundamentals.jpg`, and `udacity-android-developer.jpg`.
-- The zip contains optimized web copies; keep your originals separately for archival use.
-- The music corner accepts a local audio file selected by the visitor. It does not autoplay or embed unlicensed music.
-- Update the language dictionary in `script.js` when editing copy. The current interface includes English, Amharic, and Afaan Oromo.
-- Add verified contact details only when they are ready to be public.
-
-## Content accuracy
-
-The portfolio describes Ambo Health Hub as a built project whose hospital implementation is still under discussion, not as a deployed hospital system. The research section is presented as an early student inquiry; it does not invent sample sizes, measured findings, or publication claims. The AI scam-detection model is described without unsupported accuracy claims.
-
-## Accessibility
-
-- Keyboard-visible focus styles
-- Responsive navigation
-- Semantic sections and headings
-- Reduced-motion preference support
-- No autoplay audio
-
-## License
-
-Personal portfolio project. Add a license if you intend to permit reuse of the source.
+## Contact
+GitHub: https://github.com/IyobTech/
