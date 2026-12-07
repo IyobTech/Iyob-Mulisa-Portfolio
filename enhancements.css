@@ -1,0 +1,15 @@
+/* Portfolio interaction layer — accessible, lightweight enhancements */
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+.main-nav a[aria-current="location"]{color:var(--gold)}
+.main-nav a[aria-current="location"]:after{right:0}
+.gallery-photo{cursor:zoom-in}
+.gallery-photo:focus-within{outline:2px solid var(--gold);outline-offset:4px}
+.gallery-lightbox{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:rgba(2,5,4,.94);backdrop-filter:blur(16px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.gallery-lightbox.is-open{opacity:1;visibility:visible}
+.gallery-lightbox figure{width:min(1100px,100%);max-height:90vh;margin:0;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px}
+.gallery-lightbox img{display:block;max-width:100%;max-height:78vh;width:auto;height:auto;object-fit:contain;margin:auto;border:1px solid rgba(216,183,119,.35);box-shadow:0 24px 100px #000}
+.gallery-lightbox figcaption{color:var(--text);text-align:center;font-size:13px}
+.gallery-lightbox button{position:absolute;top:20px;right:24px;width:44px;height:44px;border:1px solid rgba(216,183,119,.45);background:#0d1715;color:var(--text);font-size:26px;cursor:pointer}
+.gallery-lightbox .lightbox-hint{position:absolute;top:32px;left:24px;color:#b8c4ba;font:10px var(--mono);letter-spacing:1px}
+@media(max-width:800px){html{scroll-padding-top:78px}.gallery-lightbox{padding:14px}.gallery-lightbox .lightbox-hint{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery-lightbox{transition:none}}
