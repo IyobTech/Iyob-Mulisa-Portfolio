@@ -53,3 +53,5 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(
 
 /* Keep source photographs uncropped and unmodified; fit the complete frame. */
 .portrait-frame img{object-fit:contain!important}.gallery-photo img{object-fit:contain!important;background:#0b1210;min-height:260px}.certificate-photo img{object-fit:contain!important}
+
+.playlist-list{display:grid;gap:8px;margin:24px 0}.playlist-list a{display:grid;grid-template-columns:28px 1fr 18px;align-items:center;column-gap:12px;padding:13px 12px;text-decoration:none;color:var(--text);border:1px solid rgba(216,183,119,.16);background:rgba(255,255,255,.025);transition:background .25s,border-color .25s,transform .25s}.playlist-list a:hover{background:rgba(167,214,165,.08);border-color:rgba(167,214,165,.42);transform:translateX(4px)}.playlist-list a>span{grid-row:span 2;color:var(--gold);font:10px var(--mono)}.playlist-list b{font-size:12px;font-weight:700}.playlist-list small{grid-column:2;color:var(--muted);font-size:10px}.playlist-list i{grid-column:3;grid-row:1/3;color:var(--green);font-style:normal}
