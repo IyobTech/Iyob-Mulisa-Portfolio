@@ -11,3 +11,6 @@ const panel=document.getElementById("musicPanel"),backdrop=document.getElementBy
 document.getElementById("audioFile").addEventListener("change",e=>{const file=e.target.files&&e.target.files[0];if(file){const audio=document.getElementById("audioPlayer");audio.src=URL.createObjectURL(file);audio.load()}});
 document.getElementById("year").textContent=new Date().getFullYear();
 const revealTargets=document.querySelectorAll(".timeline-item,.project-card,.gallery-placeholder,.research-card,.learning-list>div");if("IntersectionObserver"in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("revealed");observer.unobserve(entry.target)}}),{threshold:.12});revealTargets.forEach(el=>{el.classList.add("reveal-ready");observer.observe(el)})}
+
+// Graceful image fallback: preserve uploaded originals and avoid broken-image icons.
+document.querySelectorAll('.gallery-photo img,.certificate-photo img').forEach((img)=>{img.addEventListener('error',()=>{img.remove();img.closest('figure')?.classList.add('image-missing')},{once:true})});
