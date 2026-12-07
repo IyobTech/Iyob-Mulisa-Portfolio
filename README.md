@@ -57,3 +57,33 @@ Ambo Health Hub is described as a developed project whose possible hospital impl
 
 ## Contact
 GitHub: https://github.com/IyobTech/
+
+## Latest interaction layer
+- Active-section navigation state.
+- Keyboard-accessible gallery image preview (opens only real uploaded photographs).
+- Responsive mobile navigation and multilingual section labels.
+- Reduced-motion support and no autoplay audio.
+- AI project repository: https://github.com/IyobTech/phishing-website-detector
+- Additional lightweight interaction styles live in `enhancements.css` and `enhancements.js`.
+
+## Replaceable media checklist
+Add original files to `assets/images/` using the filenames below. Keep originals unchanged; CSS controls how they are displayed.
+
+| Filename | Purpose |
+|---|---|
+| `iyob-portrait.jpg` | Hero portrait |
+| `ai-teaching-classroom.jpg` | AI teaching / Grade 9–12 |
+| `ai-startup-center.jpg` | AI learning environment |
+| `technology-presentation.jpg` | Technology presentation |
+| `stem-center-certificate.jpg` | STEM Center certificate |
+
+Only upload media you have permission to publish. Add certificate images only when the original certificate is available. Do not replace placeholders with fabricated event or institutional photographs.
+
+## Edit the portfolio
+- Main page content and sections: `index.html`
+- Existing language dictionaries and interactions: `script.js`
+- Main visual system: `styles.css`
+- Accessible gallery and active navigation enhancements: `enhancements.js` and `enhancements.css`
+- GitHub Pages workflow: `.github/workflows/pages.yml`
+
+The site is intentionally static and does not require a backend, API key, package manager, or build command.
