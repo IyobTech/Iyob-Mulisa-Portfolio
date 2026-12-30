@@ -1,73 +1,49 @@
-# Iyob Mulisa — From Curiosity to Creation
+# IYOB MULISA — From Curiosity to Creation
 
-A responsive, multilingual personal portfolio built with semantic HTML, CSS, and vanilla JavaScript. The visual direction is **Ethiopian Futurism**: a restrained combination of Ethiopian-inspired geometry, deep green, antique gold, editorial typography, and technology-led storytelling.
+An **Ethiopian Futurism** personal portfolio built for **Iyob Mulisa** (Grade 12 student at Ambo Ifa Boru Special Boarding Secondary School, Ethiopia).
 
-## Live site
+> *"Great journeys do not always begin with great resources. Sometimes, they begin with curiosity, two small motors, and the courage to explore."*
 
-After GitHub Pages is enabled and the deployment workflow succeeds:
+## Key Features
+- **Ethiopian Futurism Design System** — Obsidian dark-first aesthetic with antique gold, Ethiopian emerald, subtle woven *tibeb* geometric motifs, warm ivory (*Research Monograph*) section contrast, and an interactive **Obsidian / Parchment** theme switcher.
+- **Interactive 3D Astrolabe** — Lightweight `Three.js` centerpiece (emerald monolith + concentric brass rings + pointer parallax) with `prefers-reduced-motion` and offscreen pause support.
+- **Full Three-Language Experience (`EN | አማ | OROMO`)** — Type-safe multilingual dictionaries (`src/i18n/en.ts`, `src/i18n/am.ts`, `src/i18n/om.ts`) covering navigation, hero, biography, timeline, research, case studies, gallery, music controls, contact, footer, metadata, and accessibility labels. Uses `Noto Sans Ethiopic` and `Noto Serif Ethiopic` for crisp Amharic rendering.
+- **Integrated Ethiopian Music Player** — Upper-right navbar player that **never autoplays**. Features:
+  - Live browser-synthesized Ethiopian pentatonic scales (**Qenet**: *Tizita*, *Ambassel*, *Bati*, *Anchihoye*) via Web Audio API with a real-time equalizer.
+  - Configurable official YouTube links & on-demand embeds in `src/data/playlist.ts`.
+- **Interactive Journey Timeline** — Scroll-linked vertical chronicle and desktop horizontal track covering all six verified milestones.
+- **Research Monograph** — Warm ivory editorial band detailing the traditional blacksmithing/technology research with an 8-stage research architecture and automatic PDF detection.
+- **Project Case Studies** — Interactive 8-part case study modal for **Ambo Health Hub**, **AI Scam Detection Model**, and the **Two-Motor Electricity Experiment**, separating developed functionality from planned or under-review work.
+- **Certificates Archive & Filterable Masonry Gallery** — Fullscreen keyboard-accessible lightbox with transparent media badges.
+- **Content Integrity First** — Zero fabricated grades, scores, dates, emails, phone numbers, AI accuracy percentages, or hospital approval claims.
 
-https://iyobtech.github.io/Iyob-Mulisa-Portfolio/
-
-## Technology
-
-- HTML5, CSS3, vanilla JavaScript
-- English, Amharic, and Afaan Oromo content in `translations.js`
-- Responsive navigation and section-aware active links
-- Reduced-motion support and keyboard-accessible controls
-- GitHub Actions + GitHub Pages (static deployment; no build step)
-- No backend, API key, or third-party runtime dependency
-
-## Run locally
-
-Open `index.html` in a browser, or serve the directory with any static file server. For example:
+## Local Development
 
 ```bash
-python -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then visit http://localhost:8000.
+## Production Build
 
-## Deploy
+```bash
+npm run build
+npm run preview
+```
 
-The repository already includes `.github/workflows/pages.yml`. It deploys the repository root on pushes to `main`.
+## Customizing Real Photos, Certificates & Contact Links
 
-1. Open repository **Settings → Pages**.
-2. Set the build/deployment source to **GitHub Actions** if it is not already selected.
-3. Push changes to `main` or run the workflow manually under **Actions**.
-4. Wait for the Pages deployment job to complete.
+1. **Personal Contact Links & Live Demo URLs**: Edit `src/data/profile.ts` (email, LinkedIn, Telegram, optional Formspree/Web3Forms endpoint, live demo URLs).
+2. **Music Playlist**: Edit `src/data/playlist.ts` to add or reorder official YouTube / Spotify / authorized links.
+3. **Real Photographs, Certificates & Research PDF**: Drop files into `public/assets/` using the exact filenames listed in `public/assets/README.md` (`iyob-portrait.jpg`, `cert-ethiocoders.jpg`, `ambo-health-hub-ui.png`, `traditional-tech-research.pdf`, etc.), then toggle the matching key to `true` inside `PROFILE_CONFIG.uploadedAssets` in `src/data/profile.ts`. Keeping unuploaded slots `false` keeps the browser console completely clean with zero 404 probes.
 
-The site uses relative asset paths, so it works from the GitHub Pages project subpath.
+## GitHub Pages Deployment
 
-## Add original images
+This project includes `.github/workflows/deploy.yml` configured for automatic deployment on push to `main`:
 
-Put only approved original assets in `assets/images/`. The site is designed to use originals without cropping, resizing, compression, filtering, rotation, or format conversion. In particular, preserve each source file's original dimensions and aspect ratio. The display uses `object-fit: contain` for the portrait.
+1. Create a new GitHub repository under your account (`IyobTech`).
+2. Push this project to the `main` branch.
+3. In your repository settings, navigate to **Settings → Pages → Source** and choose **GitHub Actions**.
+4. GitHub Actions automatically builds with the repository subpath (`VITE_BASE_PATH=/<repo-name>/`) and deploys the site.
 
-Suggested filenames:
-
-| File | Purpose |
-|---|---|
-| `iyob-portrait.jpg` | Hero portrait |
-| `ai-startup-center.jpg` | AI Startup Center photograph |
-| `ai-teaching-classroom.jpg` | Classroom / AI teaching photograph |
-| `technology-presentation.jpg` | Technology presentation photograph |
-| `stem-center-certificate.jpg` | STEM Center certificate |
-
-The above photographs were shared in an earlier conversation but are not currently present in this repository. Re-upload or add the original files to the folder to activate the image slots. No generated image is presented as documentary evidence.
-
-Other useful future assets: original Ethiocoders certificate, AI Summer Camp certificate and photographs, Ambo Health Hub screenshots, research paper PDF, and two-motor experiment photographs.
-
-## Content and integrity
-
-- Grade 8 achievement is described without inventing a numerical score.
-- The Ambo Health Hub software is described as developed; possible use by Ambo General Hospital remains under review and negotiation.
-- The scam-awareness model is described as a developing project. No accuracy or performance claims are made.
-- No unprovided email address, phone number, or LinkedIn URL is invented.
-- Music controls open official platform search pages. No audio is hosted and nothing autoplays.
-- Certificate, portrait, and gallery areas are placeholders until original assets are supplied.
-
-## Customize
-
-- Update language copy in `translations.js`.
-- Update project links and social destinations in `index.html`.
-- Add image files to `assets/images/` using the names above.
-- Update the image guide when adding more original assets.
+If hosting as a user root site (`https://<username>.github.io/`), change `VITE_BASE_PATH` in `.github/workflows/deploy.yml` to `/`.
